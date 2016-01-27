@@ -1,7 +1,7 @@
 **1. Sniper guy**
--looks like colonel Custer(the one from Night at The Museum) but with black hair and black clothes.
--eyepatch? or scope monacle?
--cavalry jacket/ cape thing?
+- looks like colonel Custer(the one from Night at The Museum) but with black hair and black clothes.
+- eyepatch? or scope monacle?
+- cavalry jacket/ cape thing?
 
 Mouse 1: shoot gun
 Mouse 2: grapple hook?
