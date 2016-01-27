@@ -3,7 +3,7 @@
 - eyepatch? or scope monacle?
 - cavalry jacket/ cape thing?
 
-Mouse 1: shoot gun/n
+Mouse 1: shoot gun.
 Mouse 2: grapple hook?
 
 Backstory
@@ -13,8 +13,8 @@ Backstory
 **2. Military cane sword guy**
 - looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adoring it
 
-Mouse 1: cane sword slash/stab
-Mouse 2: Tesla energy shield, reflects projectiles 
+Mouse 1: cane sword slash/stab.
+Mouse 2: Tesla energy shield, reflects projectiles .
 
 Backstory
 - was in the miltary i guess
@@ -24,8 +24,8 @@ Backstory
 **3. Brawler mercenary guy**
 - Gunzerker from Borderlands 2????
 
-Mouse 1: sword slash
-Mouse 2: shot gun 
+Mouse 1: sword slash.
+Mouse 2: shot gun .
 
 Backstory
 
