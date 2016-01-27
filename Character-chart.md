@@ -22,7 +22,7 @@ Backstory
 
 
 **3. Brawler mercenary guy**
--Gunzerker from Borderlands 2????
+- Gunzerker from Borderlands 2????
 
 Mouse 1: sword slash
 Mouse 2: shot gun 
@@ -31,7 +31,7 @@ Backstory
 
 
 **4. Rogue knife guy**
--Guy from thief
+- Guy from thief
 
 Mouse 1:
 Mouse 2:
