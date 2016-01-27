@@ -1,0 +1,41 @@
+**1. Sniper guy**
+-looks like colonel Custer(the one from Night at The Museum) but with black hair and black clothes.
+-eyepatch? or scope monacle?
+-cavalry jacket/ cape thing?
+
+Mouse 1: shoot gun
+Mouse 2: grapple hook?
+
+Backstory
+- Something about being a bandit gone good
+
+
+**2. Military cane sword guy**
+- looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adoring it
+
+Mouse 1: cane sword slash/stab
+Mouse 2: Tesla energy shield, reflects projectiles 
+
+Backstory
+- was in the miltary i guess
+- was a noble of some kind before he lost his wealth due to the evil corporation antagonists
+
+
+**3. Brawler mercenary guy**
+-Gunzerker from Borderlands 2????
+
+Mouse 1: sword slash
+Mouse 2: shot gun 
+
+Backstory
+-
+
+
+**4. Rogue knife guy**
+-Guy from thief
+
+Mouse 1:
+Mouse 2:
+
+Backstory
+-
