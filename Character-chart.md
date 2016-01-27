@@ -3,7 +3,7 @@
 - eyepatch? or scope monacle?
 - cavalry jacket/ cape thing?
 
-Mouse 1: shoot gun\n
+Mouse 1: shoot gun/n
 Mouse 2: grapple hook?
 
 Backstory
