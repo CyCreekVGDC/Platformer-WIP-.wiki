@@ -28,7 +28,6 @@ Mouse 1: sword slash
 Mouse 2: shot gun 
 
 Backstory
--
 
 
 **4. Rogue knife guy**
@@ -38,4 +37,3 @@ Mouse 1:
 Mouse 2:
 
 Backstory
--
