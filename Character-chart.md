@@ -22,10 +22,11 @@ Backstory
 
 
 **3. Brawler mercenary guy**
-- Gunzerker from Borderlands 2????
+- Similar to the Commando Garen skin in League of Legends, except more... steampunk-y.
+(Try searching for "Commando Garen Splash Art" for reference.)
 
 Mouse 1: sword slash.
-Mouse 2: shot gun .
+Mouse 2: sword stab/fire shotgun.
 
 Backstory
 
