@@ -29,7 +29,9 @@ Mouse 1: sword slash.
 Mouse 2: sword stab/fire shotgun.
 
 Backstory
-
+- Formerly involved in some pretty shady business and/or bandit raids.
+- Gets screwed over by another mercenary and thrown in jail.
+- Bailed out by a friend in power pulling some strings (maybe cane-sword guy?)
 
 **4. Rogue knife guy**
 - Guy from thief
