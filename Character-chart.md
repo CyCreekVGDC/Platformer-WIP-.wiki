@@ -23,7 +23,7 @@ Backstory
 
 **3. Brawler mercenary guy**
 - Similar to the Commando Garen skin in League of Legends, except more... steampunk-y.
-(Try searching for "Commando Garen Splash Art" for reference.)
+  (Try searching for "Commando Garen Splash Art" for reference.)
 
 Mouse 1: sword slash.
 Mouse 2: sword stab/fire shotgun.
