@@ -34,7 +34,7 @@ Backstory
 - Bailed out by a friend in power pulling some strings (maybe cane-sword guy?)
 
 **4. Alexis Viloré _(name not known til later)_ "(insert cool assassin work name)"- Rogue assassin**
-- looks like guy from thief
+- looks like guy from thief, but slightly more feminine
 
 Mouse 1: repeating crossbow
 Mouse 2: dodge slash
