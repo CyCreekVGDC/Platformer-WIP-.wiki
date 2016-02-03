@@ -40,5 +40,5 @@ Mouse 1: repeating crossbow
 Mouse 2: dodge slash
 
 Backstory
-- was an immigrant ---------------------------------------------\/
+- was an immigrant ------------------------------------------------------\/
 - is actually a girl, but no one knows until near the end. -->(why she covers herself so much, so no one will know her true identity)
