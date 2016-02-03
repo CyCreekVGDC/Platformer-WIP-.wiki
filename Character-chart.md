@@ -41,4 +41,4 @@ Mouse 2: dodge slash
 
 Backstory
 - was an immigrant ------------------------------------------------------\/
-- is actually a girl, but no one knows until near the end. -->(why she covers herself so much, so no one will know her true identity)
+- is actually a girl, but no one knows until near the end. -->(that's why she covers herself so much, so no one will know her true identity)
