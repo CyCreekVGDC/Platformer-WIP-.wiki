@@ -7,10 +7,10 @@ Mouse 1: shoot gun.
 Mouse 2: grapple hook?
 
 Backstory
-- Something about being a bandit gone good
+- Was a bandit, stopped being able to banditize things because the lack of individualistic enterprise
+- picked up by Joshua
 
-
-**2.Joseph Rothwell - Military cane sword guy**
+**2.Joshua Rothwell - Military cane sword guy**
 - looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adoring it
 
 Mouse 1: cane sword slash/stab.
@@ -33,10 +33,12 @@ Backstory
 - Gets screwed over by another mercenary and thrown in jail.
 - Bailed out by a friend in power pulling some strings (maybe cane-sword guy?)
 
-**4. Rogue knife guy**
-- Guy from thief
+**4. Alexis Vilore _(name not known til later)_ "(insert cool assassin work name)"- Rogue assassin**
+- looks like guy from thief
 
 Mouse 1: repeating crossbow
 Mouse 2: dodge slash
 
 Backstory
+- was an immigrant ---------------------------------------------\/
+- is actually a girl, but no one knows until near the end. -->(why she covers herself so much, so no one will know her true identity)
