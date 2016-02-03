@@ -11,3 +11,7 @@ character hit box size 32x64
 
 
 Character chart over there ----->
+
+**BackStory**
+Big evil corporation, TOP: HAT, ends of gaining a monopoly on like everything and ends up screwing the individual protagonists in some way shape or form. They end up banding together on the same causes and start an epic revenge quest
+
