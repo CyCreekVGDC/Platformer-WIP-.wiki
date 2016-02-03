@@ -33,7 +33,7 @@ Backstory
 - Gets screwed over by another mercenary and thrown in jail.
 - Bailed out by a friend in power pulling some strings (maybe cane-sword guy?)
 
-**4. Alexis Vilore _(name not known til later)_ "(insert cool assassin work name)"- Rogue assassin**
+**4. Alexis Viloré _(name not known til later)_ "(insert cool assassin work name)"- Rogue assassin**
 - looks like guy from thief
 
 Mouse 1: repeating crossbow
