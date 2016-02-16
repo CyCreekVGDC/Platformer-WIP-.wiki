@@ -44,4 +44,4 @@ Backstory
 - is actually a girl, but no one knows until near the end. -->(that's why she covers herself so much, so no one will know her true identity)
 
 **Villains**
-- TOP:HAT (The Organized Partnership: Harvey Oldeson, Avery Graves, Thaddeus McEllan)
+- TOP:HAT (The Organized Party: Harvey Oldeson, Avery Graves, Thaddeus McEllan)
