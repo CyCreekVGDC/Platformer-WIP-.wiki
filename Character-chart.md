@@ -10,7 +10,7 @@ Backstory
 - Was a bandit, stopped being able to banditize things because the lack of individualistic enterprise
 - picked up by Joshua
 
-**2.Joshua Rothwell - Military cane sword guy**
+**2. Joshua Rothwell - Military cane sword guy**
 - looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adoring it
 
 Mouse 1: cane sword slash/stab.
@@ -21,7 +21,7 @@ Backstory
 - was a noble of some kind before he lost his wealth due to the evil corporation antagonists
 
 
-**3.Thomas Revere "Rev"- Brawler mercenary guy**
+**3. Thomas Revere "Rev"- Brawler mercenary guy**
 - Similar to the Commando Garen skin in League of Legends, except more... steampunk-y.
   (Try searching for "Commando Garen Splash Art" for reference.)
 
@@ -42,3 +42,6 @@ Mouse 2: dodge slash
 Backstory
 - was an immigrant ------------------------------------------------------\/
 - is actually a girl, but no one knows until near the end. -->(that's why she covers herself so much, so no one will know her true identity)
+
+**Villains**
+- TOP:HAT (The Organized Partnership: Harvey Oldeson, ())
