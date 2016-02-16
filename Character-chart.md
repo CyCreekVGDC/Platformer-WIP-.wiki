@@ -11,7 +11,7 @@ Backstory
 - picked up by Joshua
 
 **2. Joshua Rothwell - Military cane sword guy**
-- looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adoring it
+- looks kind of like Watson from Sherlock Holmes (the movie) except with white military garb and lots of medals adorning it
 
 Mouse 1: cane sword slash/stab.
 Mouse 2: Tesla energy shield, reflects projectiles .
