@@ -1,4 +1,4 @@
-##Intro Stage##
+#Intro Stage#
 
 - This ain't no JRPG, let's start with a bang.
 - Thomas Revere/"Rev" and his mercenary buddies are briefly shown blowing a hole in the side of some building, then rushing inside, (if we need/want a minor antagonist later, have one merc with a unique sprite clearly taking the lead.)
@@ -9,8 +9,8 @@
 - Afterwards, Rev realizes he's alone, but not for long, because a horde of armed, SWAT-like officers stream into the room and arrest him, fade to black.
 
 
-##First Stage/Beginning of the first real plot arc##
-#Could be altered into multiple, smaller stages, if mid-level events get annoying to program#
+#First Stage/Beginning of the first real plot arc#
+##Could be altered into multiple, smaller stages, if mid-level events get annoying to program##
 
 - Rev is in prison, feeling hopeless.
 - Surprisingly, somebody pays his bail, and wishes to speak with him.
