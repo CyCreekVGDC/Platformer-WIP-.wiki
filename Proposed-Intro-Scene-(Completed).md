@@ -10,7 +10,7 @@
 
 
 #First Stage/Beginning of the first real plot arc#
-##Could be altered into multiple, smaller stages, if mid-level events get annoying to program##
+###Could be altered into multiple, smaller stages, if mid-level events get annoying to program###
 
 - Rev is in prison, feeling hopeless.
 - Surprisingly, somebody pays his bail, and wishes to speak with him.
